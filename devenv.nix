@@ -9,7 +9,7 @@
 {
   languages.rust.enable = true;
 
-  scripts.hello.exec = ''
+  scripts.run.exec = ''
     #!/bin/bash
 
     usage() {
