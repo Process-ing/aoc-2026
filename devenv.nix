@@ -13,7 +13,7 @@
     #!/bin/bash
 
     usage() {
-      echo "Usage: $0 -d <day> [-i <input>]" 1>&2
+      echo "Usage: run -d <day> [-i <input>]" 1>&2
       exit 1
     }
 
