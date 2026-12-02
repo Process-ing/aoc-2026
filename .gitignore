@@ -8,3 +8,10 @@ devenv.local.yaml
 
 # pre-commit
 .pre-commit-config.yaml
+
+# Inputs
+input
+
+# Added by cargo
+
+/target
