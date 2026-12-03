@@ -20,3 +20,11 @@ pub fn read_string() -> String {
   stdin.lock().read_to_string(&mut buf).unwrap();
   buf.trim().to_string()
 }
+
+pub fn read_grid<'a>() -> Vec<Vec<u8>> {
+  let stdin = io::stdin();
+  
+  stdin.lock().lines()
+    .map(|s| s.unwrap().as_bytes().to_vec())
+    .collect()
+}
