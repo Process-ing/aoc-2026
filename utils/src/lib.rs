@@ -1,4 +1,4 @@
-use std::io::{self, BufRead};
+use std::io::{self, BufRead, Read};
 
 pub fn read_list() -> Vec<i32> {
   let list_to_num = |line: String| -> i32 {
@@ -11,4 +11,12 @@ pub fn read_list() -> Vec<i32> {
   lines.into_iter()
     .map(list_to_num)
     .collect()
+}
+
+pub fn read_string() -> String {
+  let stdin = io::stdin();
+  let mut buf = String::new();
+  
+  stdin.lock().read_to_string(&mut buf).unwrap();
+  buf.trim().to_string()
 }

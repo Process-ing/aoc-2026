@@ -10,7 +10,7 @@
   languages.rust.enable = true;
 
   scripts.run.exec = ''
-    #!/bin/bash
+    #!/bin/sh
 
     usage() {
       echo "Usage: run -d <day> [-i <input>]" 1>&2
