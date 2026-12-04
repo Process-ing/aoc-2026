@@ -21,7 +21,7 @@ pub fn read_string() -> String {
   buf.trim().to_string()
 }
 
-pub fn read_grid<'a>() -> Vec<Vec<u8>> {
+pub fn read_lines() -> Vec<Vec<u8>> {
   let stdin = io::stdin();
   
   stdin.lock().lines()

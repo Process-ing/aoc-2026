@@ -1,4 +1,4 @@
-use utils::read_grid;
+use utils::read_lines;
 
 fn count_squares(map: &[Vec<u8>]) -> usize {
     let (rows, cols) = (map.len(), map[0].len());
@@ -55,7 +55,7 @@ fn count_rotated_squares(map: &[Vec<u8>]) -> usize {
 }
 
 fn main() {
-    let map = read_grid();
+    let map = read_lines();
 
     let result1 = count_squares(&map);
     println!("Answer 1: {result1}");
