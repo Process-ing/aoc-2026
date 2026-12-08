@@ -9,6 +9,8 @@
 {
   languages.rust.enable = true;
 
+  packages = with pkgs; [ z3 ];
+
   scripts.run.exec = ''
     #!/bin/sh
 
